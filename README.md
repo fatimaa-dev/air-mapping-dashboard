@@ -1,14 +1,14 @@
-# Air Mapping Dashboard
-
-A React + Vite air quality dashboard that lets you search any city or village or use your location to see live AQI, pollutant details, and a short forecast strip.
+# air-mapping-dashboard
+Air Mapping Dashboard is a React and Vite air-quality web app that lets users search any place, see live AQI on a map, track a 30-day trend, and receive alerts when pollution reaches dangerous levels. It uses Open-Meteo, OpenAQ, and Nominatim fallbacks, plus light/dark mode, favorites, history, and auto-refresh.
 
 ## Features
 
-- Search a city or village by name
-- Use geolocation to detect your current area
-- Pull live AQI data from Open-Meteo
-- Show current AQI, pollutant values, and a 12-hour outlook
-- No API key required
+- Search any city, village, or tiny location by name
+- Use your current location with geolocation
+- View live AQI, pollutant details, and a 30-day trend
+- Switch between light and dark mode
+- Save favorites and browsing history
+- Receive warnings when air quality becomes dangerous
 
 ## Run it
 
@@ -18,16 +18,8 @@ npm install
 npm run dev
 ```
 
-Then open the local Vite URL shown in the terminal.
-
 ## Build
 
 ```powershell
 npm run build
 ```
-
-## Notes
-
-- Search results use Open-Meteo geocoding.
-- Geolocation only works on secure origins or localhost in most browsers.
-- The dashboard uses the European AQI field from Open-Meteo as the main reading.
