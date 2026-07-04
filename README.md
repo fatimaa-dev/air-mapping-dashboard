@@ -1,54 +1,137 @@
-# Air Mapping Dashboard
+# 🌍 Air Mapping Dashboard
 
-Air Mapping Dashboard is a React and Vite-based air quality web app that helps users search any place, view current AQI information, explore a 30-day trend, and get alerts when air quality becomes dangerous. It is designed to work for large cities, small towns, villages, and less-known locations by combining multiple data sources and fallback lookups.
+🚀 **Live Demo:** https://air-mapping-dashboard.vercel.app/
 
-## Overview
+Air Mapping Dashboard is a modern React + Vite web application that provides real-time air quality information for locations around the world. The dashboard enables users to search any city, town, village, or less-known place, visualize air quality metrics, monitor pollution trends, and receive alerts when air conditions become unhealthy.
 
-The app provides a clean dashboard for checking air quality data in real time. Users can search locations by name, use their current location, save favorites, review recent searches, and switch between light and dark themes. The interface includes a map, trend chart, pollutant details, and a warning system for hazardous air quality.
+Designed with a responsive and user-friendly interface, the application combines multiple public APIs with intelligent fallback mechanisms to ensure reliable air quality data, even for locations where primary providers have limited coverage.
 
-## Features
+---
 
-- Search any city, town, village, or unknown place
-- Use geolocation to detect your current area
-- View live AQI data in a clean dashboard
-- See a map marker for the selected location
-- Track a 30-day AQI trend
-- Get warnings when AQI becomes dangerous
-- Switch between light mode and dark mode
-- Save favorite locations
-- Keep search history
-- Auto-refresh data at regular intervals
-- Works with fallback sources for small or uncommon places
+## ✨ Key Features
 
-## Data Sources
+- 🌍 Search any city, town, village, or remote location
+- 📍 Detect and analyze your current location using browser geolocation
+- 🌫️ View real-time Air Quality Index (AQI)
+- 📊 Interactive 30-day AQI trend visualization
+- 🗺️ Integrated map with precise location marker
+- ⚠️ Automatic alerts for hazardous air quality
+- 🌙 Light & Dark mode support
+- ⭐ Save favorite locations for quick access
+- 🕒 Search history stored locally
+- 🔄 Auto-refresh for live air quality updates
+- 🌐 Multiple fallback APIs for better location coverage
+- 📱 Fully responsive design for desktop and mobile devices
 
-The dashboard uses a fallback chain so it can still return results for smaller or less common places:
+---
 
-- Open-Meteo for the primary air quality and geocoding data
-- OpenAQ as a fallback for air quality readings
-- Nominatim as a fallback for location lookup
+## 📖 Overview
 
-## Tech Stack
+Air pollution has become one of the world's most pressing environmental challenges. Monitoring air quality helps people make informed decisions about outdoor activities, travel, and personal health.
 
-- React
+Air Mapping Dashboard simplifies this process by presenting complex environmental data through an intuitive interface. Users can instantly search for any location, explore pollutant levels, visualize historical trends, and monitor changing air conditions in real time.
+
+Unlike many AQI dashboards that only support major cities, this application integrates multiple geocoding and air quality services to improve support for villages, towns, and lesser-known locations.
+
+---
+
+## 🛠️ Technology Stack
+
+### Frontend
+- React.js
 - Vite
+- JavaScript (ES6+)
+- CSS3
+
+### Mapping
 - Leaflet
 - React Leaflet
-- JavaScript
-- CSS
-- Browser Geolocation API
-- Browser Notification API
-- LocalStorage for persistence
 
-## Project Structure
+### APIs
+- Open-Meteo Air Quality API
+- OpenAQ API
+- Nominatim Geocoding API
 
-- `src/App.jsx` - main dashboard logic and UI
-- `src/main.jsx` - app entry point
-- `src/styles.css` - dashboard styling
-- `public/` - static assets
-- `package.json` - dependencies and scripts
+### Browser APIs
+- Geolocation API
+- Notification API
+- LocalStorage API
 
-## Installation
+---
 
-```powershell
+## 🚀 Live Application
+
+Experience the application here:
+
+**🔗 https://air-mapping-dashboard.vercel.app/**
+
+No installation is required. Simply open the link in your browser and begin exploring air quality information for locations around the world.
+
+---
+
+## 📂 Project Structure
+
+```text
+air-mapping-dashboard/
+│
+├── public/
+├── src/
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── styles.css
+│
+├── index.html
+├── package.json
+├── vite.config.js
+├── README.md
+└── LICENSE
+```
+
+---
+
+## ⚙️ Installation
+
+Clone the repository:
+
+```bash
+git clone https://github.com/fatimaa-dev/air-mapping-dashboard.git
+```
+
+Navigate into the project:
+
+```bash
+cd air-mapping-dashboard
+```
+
+Install dependencies:
+
+```bash
 npm install
+```
+
+Start the development server:
+
+```bash
+npm run dev
+```
+
+Build for production:
+
+```bash
+npm run build
+```
+
+Preview the production build:
+
+```bash
+npm run preview
+```
+
+---
+
+## 👩‍💻 Author
+
+**Faiza Fatima**
+
+- GitHub: https://github.com/fatimaa-dev
+- Live Demo: https://air-mapping-dashboard.vercel.app/
